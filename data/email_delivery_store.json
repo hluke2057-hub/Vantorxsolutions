@@ -1,16 +1,16 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-20T23:57:28.326Z",
+  "lastUpdated": "2026-11-21T21:02:25.433Z",
   "stats": {
-    "totalProcessed": 70,
-    "totalSent": 70,
+    "totalProcessed": 85,
+    "totalSent": 85,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
     "totalFailed": 0,
     "totalReplied": 0,
     "totalUnsubscribed": 0,
-    "deliveryRate": "2.9%",
+    "deliveryRate": "2.4%",
     "bounceRate": "0.0%",
     "complaintRate": "0.00%"
   },
@@ -994,6 +994,216 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-11-20T23:57:28.326Z"
+    },
+    "01a1ffea-cecd-7e38-bc38-0f89ab6fdfd0": {
+      "id": "01a1ffea-cecd-7e38-bc38-0f89ab6fdfd0",
+      "recipient": "contact@allweathercontractors.com",
+      "businessName": "All Weather Contractors",
+      "subject": "Final note regarding All Weather Contractors call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:20.927Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:20.927Z"
+    },
+    "01a1ffea-cf9c-72f6-bdce-e8c9a66cea3e": {
+      "id": "01a1ffea-cf9c-72f6-bdce-e8c9a66cea3e",
+      "recipient": "frank@targetairconditioning.com",
+      "businessName": "Target Air Conditioning",
+      "subject": "Final note regarding Target Air Conditioning call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:21.137Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:21.137Z"
+    },
+    "01a1ffea-d20d-7400-822a-4db006baa448": {
+      "id": "01a1ffea-d20d-7400-822a-4db006baa448",
+      "recipient": "service@coolingadvisors.com",
+      "businessName": "Cooling Advisors",
+      "subject": "Final note regarding Cooling Advisors call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:21.759Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:21.759Z"
+    },
+    "01a1ffea-d290-7b1c-89f1-fc42964521a0": {
+      "id": "01a1ffea-d290-7b1c-89f1-fc42964521a0",
+      "recipient": "office@texasstarroofing.com",
+      "businessName": "Texas Star Roofing",
+      "subject": "Final note regarding Texas Star Roofing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:21.890Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:21.890Z"
+    },
+    "01a1ffea-d3c2-77ef-a1f5-3f29cc4ecd85": {
+      "id": "01a1ffea-d3c2-77ef-a1f5-3f29cc4ecd85",
+      "recipient": "jeff@peakroofingconstruction.com",
+      "businessName": "Peak Roofing & Construction",
+      "subject": "Final note regarding Peak Roofing & Construction call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:22.196Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:22.196Z"
+    },
+    "01a1ffea-d446-7e25-b649-8deca194bcdf": {
+      "id": "01a1ffea-d446-7e25-b649-8deca194bcdf",
+      "recipient": "mark@coppellplumbing.com",
+      "businessName": "Coppell Plumbing",
+      "subject": "Final note regarding Coppell Plumbing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:22.329Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:22.329Z"
+    },
+    "01a1ffea-d526-7dd1-9a41-279b81bcc3f7": {
+      "id": "01a1ffea-d526-7dd1-9a41-279b81bcc3f7",
+      "recipient": "mark@publicserviceplumbers.com",
+      "businessName": "Public Service Plumbers",
+      "subject": "Final note regarding Public Service Plumbers call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:22.558Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:22.558Z"
+    },
+    "01a1ffea-d648-70d2-aad4-6d45e2e228ac": {
+      "id": "01a1ffea-d648-70d2-aad4-6d45e2e228ac",
+      "recipient": "office@cloverelectric.com",
+      "businessName": "Clover Electric",
+      "subject": "Final note regarding Clover Electric call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:22.860Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:22.860Z"
+    },
+    "01a1ffea-d73c-723e-ad25-d1f3e91fa121": {
+      "id": "01a1ffea-d73c-723e-ad25-d1f3e91fa121",
+      "recipient": "justin@blackhillrestoration.com",
+      "businessName": "Blackhill Restoration",
+      "subject": "Final note regarding Blackhill Restoration call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:23.087Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:23.087Z"
+    },
+    "01a1ffea-d8b6-7e0c-9a5b-81f2d14997cc": {
+      "id": "01a1ffea-d8b6-7e0c-9a5b-81f2d14997cc",
+      "recipient": "eric@regentrestoration.com",
+      "businessName": "Regent Restoration",
+      "subject": "Final note regarding Regent Restoration call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:23.464Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:23.464Z"
+    },
+    "01a1ffea-d949-7c74-ace8-4c6fae614a02": {
+      "id": "01a1ffea-d949-7c74-ace8-4c6fae614a02",
+      "recipient": "david@efficienthomesolutions.com",
+      "businessName": "Efficient Home Solutions",
+      "subject": "Final note regarding Efficient Home Solutions call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:23.619Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:23.619Z"
+    },
+    "01a1ffea-db72-7f01-bbb9-302d32c17990": {
+      "id": "01a1ffea-db72-7f01-bbb9-302d32c17990",
+      "recipient": "steve@tempoair.com",
+      "businessName": "Tempo Air",
+      "subject": "Final note regarding Tempo Air call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:24.169Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:24.169Z"
+    },
+    "01a1ffea-dd0b-7303-9fb7-000271ee0771": {
+      "id": "01a1ffea-dd0b-7303-9fb7-000271ee0771",
+      "recipient": "info@johnmoore.com",
+      "businessName": "John Moore Services",
+      "subject": "Final note regarding John Moore Services call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:24.570Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:24.570Z"
+    },
+    "01a1ffea-ddef-78f1-8dd8-0183a881de4d": {
+      "id": "01a1ffea-ddef-78f1-8dd8-0183a881de4d",
+      "recipient": "paul@universalhomeexperts.com",
+      "businessName": "Universal Home Experts",
+      "subject": "Final note regarding Universal Home Experts call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:24.800Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:24.800Z"
+    },
+    "01a1ffea-e066-76b9-82a7-6f714d1dca72": {
+      "id": "01a1ffea-e066-76b9-82a7-6f714d1dca72",
+      "recipient": "rick@richmondsair.com",
+      "businessName": "Richmond's Air",
+      "subject": "Final note regarding Richmond's Air call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-21T21:02:25.433Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-21T21:02:25.433Z"
     }
   },
   "suppressions": [
@@ -1842,6 +2052,186 @@
       "timestamp": "2026-11-20T23:57:28.326Z",
       "details": {
         "subject": "Final note regarding Greens Energy Services call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294940927_ysmv",
+      "emailId": "01a1ffea-cecd-7e38-bc38-0f89ab6fdfd0",
+      "recipient": "contact@allweathercontractors.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:20.927Z",
+      "details": {
+        "subject": "Final note regarding All Weather Contractors call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294941137_h7gf",
+      "emailId": "01a1ffea-cf9c-72f6-bdce-e8c9a66cea3e",
+      "recipient": "frank@targetairconditioning.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:21.137Z",
+      "details": {
+        "subject": "Final note regarding Target Air Conditioning call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294941759_46rb",
+      "emailId": "01a1ffea-d20d-7400-822a-4db006baa448",
+      "recipient": "service@coolingadvisors.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:21.759Z",
+      "details": {
+        "subject": "Final note regarding Cooling Advisors call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294941890_bxrf",
+      "emailId": "01a1ffea-d290-7b1c-89f1-fc42964521a0",
+      "recipient": "office@texasstarroofing.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:21.890Z",
+      "details": {
+        "subject": "Final note regarding Texas Star Roofing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294942196_ldp7",
+      "emailId": "01a1ffea-d3c2-77ef-a1f5-3f29cc4ecd85",
+      "recipient": "jeff@peakroofingconstruction.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:22.196Z",
+      "details": {
+        "subject": "Final note regarding Peak Roofing & Construction call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294942329_sbl6",
+      "emailId": "01a1ffea-d446-7e25-b649-8deca194bcdf",
+      "recipient": "mark@coppellplumbing.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:22.329Z",
+      "details": {
+        "subject": "Final note regarding Coppell Plumbing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294942558_hqe3",
+      "emailId": "01a1ffea-d526-7dd1-9a41-279b81bcc3f7",
+      "recipient": "mark@publicserviceplumbers.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:22.558Z",
+      "details": {
+        "subject": "Final note regarding Public Service Plumbers call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294942860_ordz",
+      "emailId": "01a1ffea-d648-70d2-aad4-6d45e2e228ac",
+      "recipient": "office@cloverelectric.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:22.860Z",
+      "details": {
+        "subject": "Final note regarding Clover Electric call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294943087_b2rx",
+      "emailId": "01a1ffea-d73c-723e-ad25-d1f3e91fa121",
+      "recipient": "justin@blackhillrestoration.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:23.087Z",
+      "details": {
+        "subject": "Final note regarding Blackhill Restoration call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294943464_vzsj",
+      "emailId": "01a1ffea-d8b6-7e0c-9a5b-81f2d14997cc",
+      "recipient": "eric@regentrestoration.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:23.464Z",
+      "details": {
+        "subject": "Final note regarding Regent Restoration call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294943619_kvfg",
+      "emailId": "01a1ffea-d949-7c74-ace8-4c6fae614a02",
+      "recipient": "david@efficienthomesolutions.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:23.619Z",
+      "details": {
+        "subject": "Final note regarding Efficient Home Solutions call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294944169_333h",
+      "emailId": "01a1ffea-db72-7f01-bbb9-302d32c17990",
+      "recipient": "steve@tempoair.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:24.169Z",
+      "details": {
+        "subject": "Final note regarding Tempo Air call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294944570_t07d",
+      "emailId": "01a1ffea-dd0b-7303-9fb7-000271ee0771",
+      "recipient": "info@johnmoore.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:24.570Z",
+      "details": {
+        "subject": "Final note regarding John Moore Services call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294944800_44r7",
+      "emailId": "01a1ffea-ddef-78f1-8dd8-0183a881de4d",
+      "recipient": "paul@universalhomeexperts.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:24.800Z",
+      "details": {
+        "subject": "Final note regarding Universal Home Experts call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795294945433_vdzr",
+      "emailId": "01a1ffea-e066-76b9-82a7-6f714d1dca72",
+      "recipient": "rick@richmondsair.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-21T21:02:25.433Z",
+      "details": {
+        "subject": "Final note regarding Richmond's Air call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
