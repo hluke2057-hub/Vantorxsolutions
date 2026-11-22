@@ -1,16 +1,16 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-22T17:44:31.200Z",
+  "lastUpdated": "2026-11-22T23:30:38.104Z",
   "stats": {
-    "totalProcessed": 88,
-    "totalSent": 88,
+    "totalProcessed": 93,
+    "totalSent": 93,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
     "totalFailed": 0,
     "totalReplied": 0,
     "totalUnsubscribed": 0,
-    "deliveryRate": "2.3%",
+    "deliveryRate": "2.2%",
     "bounceRate": "0.0%",
     "complaintRate": "0.00%"
   },
@@ -1246,6 +1246,76 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-11-22T17:44:31.200Z"
+    },
+    "01a20598-e9b1-708b-9563-0bada5fb0130": {
+      "id": "01a20598-e9b1-708b-9563-0bada5fb0130",
+      "recipient": "chris@precisionroofcrafters.com",
+      "businessName": "Precision Roof Crafters",
+      "subject": "Final note regarding Precision Roof Crafters call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-22T23:30:37.140Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-22T23:30:37.140Z"
+    },
+    "01a20598-ea79-7dea-ae20-49af7e78a1b9": {
+      "id": "01a20598-ea79-7dea-ae20-49af7e78a1b9",
+      "recipient": "peter@strataroofingandconstruction.com",
+      "businessName": "Strata Roofing and Construction",
+      "subject": "Final note regarding Strata Roofing and Construction call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-22T23:30:37.344Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-22T23:30:37.344Z"
+    },
+    "01a20598-ebfd-7db0-9022-1b747249ac71": {
+      "id": "01a20598-ebfd-7db0-9022-1b747249ac71",
+      "recipient": "info@aaronselectricalservice.com",
+      "businessName": "Aaron's Electrical Service",
+      "subject": "Final note regarding Aaron's Electrical Service call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-22T23:30:37.733Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-22T23:30:37.733Z"
+    },
+    "01a20598-eccb-7953-a2b7-c598c921fd2a": {
+      "id": "01a20598-eccb-7953-a2b7-c598c921fd2a",
+      "recipient": "info@bestroofing.net",
+      "businessName": "Best Roofing",
+      "subject": "Final note regarding Best Roofing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-22T23:30:37.941Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-22T23:30:37.941Z"
+    },
+    "01a20598-ed6e-739f-9655-49f44c8bcde2": {
+      "id": "01a20598-ed6e-739f-9655-49f44c8bcde2",
+      "recipient": "dan@coolairusa.com",
+      "businessName": "Cool Air USA",
+      "subject": "Final note regarding Cool Air USA call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-22T23:30:38.104Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-22T23:30:38.104Z"
     }
   },
   "suppressions": [
@@ -2310,6 +2380,66 @@
       "timestamp": "2026-11-22T17:44:31.200Z",
       "details": {
         "subject": "Final note regarding Mister Plumber Inc. call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795390237140_tn4b",
+      "emailId": "01a20598-e9b1-708b-9563-0bada5fb0130",
+      "recipient": "chris@precisionroofcrafters.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-22T23:30:37.140Z",
+      "details": {
+        "subject": "Final note regarding Precision Roof Crafters call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795390237344_2f1j",
+      "emailId": "01a20598-ea79-7dea-ae20-49af7e78a1b9",
+      "recipient": "peter@strataroofingandconstruction.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-22T23:30:37.344Z",
+      "details": {
+        "subject": "Final note regarding Strata Roofing and Construction call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795390237733_gfm1",
+      "emailId": "01a20598-ebfd-7db0-9022-1b747249ac71",
+      "recipient": "info@aaronselectricalservice.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-22T23:30:37.733Z",
+      "details": {
+        "subject": "Final note regarding Aaron's Electrical Service call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795390237941_t6es",
+      "emailId": "01a20598-eccb-7953-a2b7-c598c921fd2a",
+      "recipient": "info@bestroofing.net",
+      "type": "email.sent",
+      "timestamp": "2026-11-22T23:30:37.941Z",
+      "details": {
+        "subject": "Final note regarding Best Roofing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795390238104_oth6",
+      "emailId": "01a20598-ed6e-739f-9655-49f44c8bcde2",
+      "recipient": "dan@coolairusa.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-22T23:30:38.104Z",
+      "details": {
+        "subject": "Final note regarding Cool Air USA call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
