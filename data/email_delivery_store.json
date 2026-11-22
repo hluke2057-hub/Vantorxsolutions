@@ -1,16 +1,16 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-21T21:02:25.433Z",
+  "lastUpdated": "2026-11-22T17:44:31.200Z",
   "stats": {
-    "totalProcessed": 85,
-    "totalSent": 85,
+    "totalProcessed": 88,
+    "totalSent": 88,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
     "totalFailed": 0,
     "totalReplied": 0,
     "totalUnsubscribed": 0,
-    "deliveryRate": "2.4%",
+    "deliveryRate": "2.3%",
     "bounceRate": "0.0%",
     "complaintRate": "0.00%"
   },
@@ -1204,6 +1204,48 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-11-21T21:02:25.433Z"
+    },
+    "01a2045c-0982-7cdd-9d9b-3598cee61490": {
+      "id": "01a2045c-0982-7cdd-9d9b-3598cee61490",
+      "recipient": "service@friendlyac.com",
+      "businessName": "Friendly A/C",
+      "subject": "Final note regarding Friendly A/C call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-22T17:44:30.411Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-22T17:44:30.411Z"
+    },
+    "01a2045c-0b3d-7855-bf06-283fab9e29c2": {
+      "id": "01a2045c-0b3d-7855-bf06-283fab9e29c2",
+      "recipient": "service@ewingair.com",
+      "businessName": "Ewing & Ewing Air Conditioning",
+      "subject": "Final note regarding Ewing & Ewing Air Conditioning call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-22T17:44:30.862Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-22T17:44:30.862Z"
+    },
+    "01a2045c-0c8e-77de-a1b9-f2d83a0601ef": {
+      "id": "01a2045c-0c8e-77de-a1b9-f2d83a0601ef",
+      "recipient": "dispatch@misterplumberinc.com",
+      "businessName": "Mister Plumber Inc.",
+      "subject": "Final note regarding Mister Plumber Inc. call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-11-22T17:44:31.200Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-11-22T17:44:31.200Z"
     }
   },
   "suppressions": [
@@ -2232,6 +2274,42 @@
       "timestamp": "2026-11-21T21:02:25.433Z",
       "details": {
         "subject": "Final note regarding Richmond's Air call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795369470411_wdms",
+      "emailId": "01a2045c-0982-7cdd-9d9b-3598cee61490",
+      "recipient": "service@friendlyac.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-22T17:44:30.411Z",
+      "details": {
+        "subject": "Final note regarding Friendly A/C call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795369470862_9iuh",
+      "emailId": "01a2045c-0b3d-7855-bf06-283fab9e29c2",
+      "recipient": "service@ewingair.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-22T17:44:30.863Z",
+      "details": {
+        "subject": "Final note regarding Ewing & Ewing Air Conditioning call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1795369471200_rc5y",
+      "emailId": "01a2045c-0c8e-77de-a1b9-f2d83a0601ef",
+      "recipient": "dispatch@misterplumberinc.com",
+      "type": "email.sent",
+      "timestamp": "2026-11-22T17:44:31.200Z",
+      "details": {
+        "subject": "Final note regarding Mister Plumber Inc. call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
