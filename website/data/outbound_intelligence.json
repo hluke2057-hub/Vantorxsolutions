@@ -1,6 +1,6 @@
 {
   "version": "5.1.0",
-  "lastUpdated": "2026-12-01T20:53:27.957Z",
+  "lastUpdated": "2026-12-03T18:43:43.597Z",
   "systemStatus": {
     "mode": "24/7 Multi-Service Autonomous Engine",
     "autoSenderStatus": "RUNNING",
@@ -30,7 +30,7 @@
     "zoomCtaTarget": "10-Minute Live Interactive Demo"
   },
   "metrics": {
-    "totalSent": 1202,
+    "totalSent": 1206,
     "totalOpened": 0,
     "totalUnopened48h": 0,
     "totalReplied": 0,
@@ -40,9 +40,9 @@
     "overallOpenRate": "0.0%",
     "overallReplyRate": "0.0%",
     "zoomBookingRate": "0.0%",
-    "todaySent": 10,
+    "todaySent": 4,
     "dailyLimit": 100,
-    "todayRemaining": 90
+    "todayRemaining": 96
   },
   "pitchVariants": [
     {
@@ -180,6 +180,74 @@
   ],
   "inboundResponses": [],
   "recentDispatches": [
+    {
+      "id": "md_069",
+      "company": "T&S Roofing Systems",
+      "owner": "Danny",
+      "title": "CEO",
+      "email": "info@tsroofingsystems.com",
+      "phone": "(305) 639-7663",
+      "city": "Miami, FL",
+      "trade": "Roofing",
+      "serviceCategory": "Scale Enterprise Tier (,297/mo)",
+      "subject": "Final note regarding T&S Roofing Systems call capture",
+      "body": "Hi Danny,\n\nI was running an AI search audit on ChatGPT, Perplexity, and Google Gemini for top-recommended Roofing contractors in Miami, FL.\n\nWhile T&S Roofing Systems has great local reviews, when homeowners ask ChatGPT or Perplexity 'Who is the best Roofing contractor near me?', the AI search engines aren't recommending you — they are directing high-ticket jobs to competitors.\n\nHere is why: Traditional SEO only targets old Google links. Today, millions of homeowners search using AI assistants on their phones. AI engines ignore traditional keywords unless your company has an engineered llms.txt protocol and structured Schema knowledge graph.\n\nI prepared your company's full AI search and operations audit here:\n-> https://www.vantorxsolutions.com/audit/?id=md_069\n\nWe built the AEO Engine (Answer Engine Optimization) specifically for trade contractors to get you ranked as the #1 recommended answer across ChatGPT, Perplexity, Claude, and Gemini.\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you what ChatGPT says when local homeowners search for Roofing in Miami, FL?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "touch": 1,
+      "resendMessageId": "01a23d38-32a4-70da-935f-c9e5b97c0ab4",
+      "sent": true,
+      "dispatchedAt": "2026-12-03T18:43:42.934Z"
+    },
+    {
+      "id": "tb_086",
+      "company": "Action Air Conditioning",
+      "owner": "Ron",
+      "title": "Owner",
+      "email": "info@actionairconditioning.com",
+      "phone": "(813) 653-4221",
+      "city": "Brandon, FL",
+      "trade": "HVAC",
+      "serviceCategory": "24/7 AI Phone Receptionist (Ava)",
+      "subject": "Final note regarding Action Air Conditioning call capture",
+      "body": "Hi Ron,\n\nSaw your solid reputation in Brandon, FL — congrats on building a trusted local brand.\n\nI was auditing local HVAC providers in Brandon, FL and noticed that after 5:00 PM and on weekends, customer calls either hit an answering service or go straight to voicemail.\n\nIn HVAC, customers needing prompt service almost never wait for a callback — they hang up and call the next competitor who answers. We calculated that missing just 2–3 after-hours or overflow calls a week costs Action Air Conditioning roughly $8,500/mo in lost jobs.\n\nI put together your confidential live diagnostic file here:\n-> https://www.vantorxsolutions.com/audit/?id=tb_086\n\nWe built Ava, an AI phone receptionist designed specifically for service businesses:\n1. Answers in 1 ring, 24/7/365, with natural human conversation\n2. Triages urgent requests vs. general inquiries\n3. Books appointments directly into your Google / Outlook calendar\n4. Sends priority SMS alerts directly to your on-call team or cell phone\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you how Ava handles a live call test?\n\nYou can also test Ava live right now from your cell phone at (561) 813-8602.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "touch": 1,
+      "resendMessageId": "01a23d38-3352-7032-baa7-64da170fa99c",
+      "sent": true,
+      "dispatchedAt": "2026-12-03T18:43:43.109Z"
+    },
+    {
+      "id": "tb_091",
+      "company": "Bay Area Electric",
+      "owner": "Jim",
+      "title": "Master Electrician",
+      "email": "info@bayareaelectric.com",
+      "phone": "(813) 961-2683",
+      "city": "Tampa, FL",
+      "trade": "Electrical",
+      "serviceCategory": "24/7 AI Phone Receptionist (Ava)",
+      "subject": "Final note regarding Bay Area Electric call capture",
+      "body": "Hi Jim,\n\nSaw your solid reputation in Tampa, FL — congrats on building a trusted local brand.\n\nI was auditing local Electrical providers in Tampa, FL and noticed that after 5:00 PM and on weekends, customer calls either hit an answering service or go straight to voicemail.\n\nIn Electrical, customers needing prompt service almost never wait for a callback — they hang up and call the next competitor who answers. We calculated that missing just 2–3 after-hours or overflow calls a week costs Bay Area Electric roughly $8,500/mo in lost jobs.\n\nI put together your confidential live diagnostic file here:\n-> https://www.vantorxsolutions.com/audit/?id=tb_091\n\nWe built Ava, an AI phone receptionist designed specifically for service businesses:\n1. Answers in 1 ring, 24/7/365, with natural human conversation\n2. Triages urgent requests vs. general inquiries\n3. Books appointments directly into your Google / Outlook calendar\n4. Sends priority SMS alerts directly to your on-call team or cell phone\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you how Ava handles a live call test?\n\nYou can also test Ava live right now from your cell phone at (561) 813-8602.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "touch": 1,
+      "resendMessageId": "01a23d38-344e-7ec7-a007-2b8391787a31",
+      "sent": true,
+      "dispatchedAt": "2026-12-03T18:43:43.361Z"
+    },
+    {
+      "id": "tb_100",
+      "company": "Air Care Heating & Cooling",
+      "owner": "Tony",
+      "title": "Owner",
+      "email": "info@aircareheatingcooling.com",
+      "phone": "(727) 581-2273",
+      "city": "Largo, FL",
+      "trade": "HVAC",
+      "serviceCategory": "LeadFlow 90-Second SMS Speed-to-Lead",
+      "subject": "Final note regarding Air Care Heating & Cooling call capture",
+      "body": "Hi Tony,\n\nQuick question regarding Air Care Heating & Cooling's customer response speed:\n\nWhen customers in Largo, FL fill out an online estimate request or call while your team is tied up on active jobs, what is your average follow-up time?\n\nHarvard Business Review research shows that businesses that respond to leads within 90 seconds are 700% more likely to close the job compared to waiting just 30 minutes. In HVAC, speed is everything.\n\nI prepared your shop's speed-to-lead audit here:\n-> https://www.vantorxsolutions.com/audit/?id=tb_100\n\nWe deploy LeadFlow specifically for local trade contractors:\n• Automatically sends an instant, personalized two-way SMS within 3 seconds whenever a daytime call is missed\n• Follows up with online estimate requests in under 90 seconds\n• Rescues up to $7,800/mo in lost revenue before homeowners call a competitor\n\nCould we hop on a quick 10–15 minute Zoom call this Tuesday or Thursday so I can show you our live missed-call speed test?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "touch": 1,
+      "resendMessageId": "01a23d38-3530-7f3e-b564-a4cd81f116be",
+      "sent": true,
+      "dispatchedAt": "2026-12-03T18:43:43.589Z"
+    },
     {
       "id": "pb_004",
       "company": "Friendly A/C",
@@ -1834,74 +1902,6 @@
       "resendMessageId": "01a1f517-ce99-7e46-a8a2-332ec5ae5dca",
       "sent": true,
       "dispatchedAt": "2026-11-19T18:35:40.636Z"
-    },
-    {
-      "id": "nfl_127",
-      "company": "All Weather Contractors",
-      "owner": "Dan",
-      "title": "General Manager",
-      "email": "contact@allweathercontractors.com",
-      "phone": "(904) 781-7060",
-      "city": "Jacksonville, FL",
-      "trade": "HVAC",
-      "serviceCategory": "Scale Enterprise Tier (,297/mo)",
-      "subject": "Re: Quick question for Dan regarding All Weather Contractors AI search rankings",
-      "body": "Hi Dan,\n\nFollowing up on my note from earlier this week — I know you're busy managing operations at All Weather Contractors.\n\nI included your shop's live diagnostic audit file here:\n-> https://www.vantorxsolutions.com/audit/?id=nfl_127\n\nI also wanted to leave you our direct demo line: (561) 813-8602.\n\nIf you call it from your cell phone right now, you can experience Ava (our AI phone receptionist) firsthand. She speaks naturally, triages customer inquiries, and books directly into your calendar without putting callers on hold.\n\nWould you be open to a quick 10-minute Zoom screen share this week to see how we've set this up for other businesses in your area?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 2,
-      "resendMessageId": "01a1f01b-cf30-7d90-a489-7cff469b066c",
-      "sent": true,
-      "dispatchedAt": "2026-11-18T19:21:56.840Z"
-    },
-    {
-      "id": "pb_142",
-      "company": "Target Air Conditioning",
-      "owner": "Frank",
-      "title": "President",
-      "email": "frank@targetairconditioning.com",
-      "phone": "(239) 540-0909",
-      "city": "Cape Coral, FL",
-      "trade": "HVAC",
-      "serviceCategory": "LeadFlow 90-Second SMS Speed-to-Lead",
-      "subject": "Re: Quick question for Frank regarding Target Air Conditioning quote requests",
-      "body": "Hi Frank,\n\nFollowing up on my note from earlier this week — I know you're busy managing operations at Target Air Conditioning.\n\nI included your shop's live diagnostic audit file here:\n-> https://www.vantorxsolutions.com/audit/?id=pb_142\n\nI also wanted to leave you our direct demo line: (561) 813-8602.\n\nIf you call it from your cell phone right now, you can experience Ava (our AI phone receptionist) firsthand. She speaks naturally, triages customer inquiries, and books directly into your calendar without putting callers on hold.\n\nWould you be open to a quick 10-minute Zoom screen share this week to see how we've set this up for other businesses in your area?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 2,
-      "resendMessageId": "01a1f01b-cfef-7e1d-b98e-c1fe0a519c23",
-      "sent": true,
-      "dispatchedAt": "2026-11-18T19:21:57.030Z"
-    },
-    {
-      "id": "pb_150",
-      "company": "Cooling Advisors",
-      "owner": "Chris",
-      "title": "Managing Partner",
-      "email": "service@coolingadvisors.com",
-      "phone": "(561) 899-7359",
-      "city": "West Palm Beach, FL",
-      "trade": "HVAC",
-      "serviceCategory": "AEO Engine (ChatGPT & Apple Search Optimization)",
-      "subject": "Re: Quick question for Chris regarding Cooling Advisors AI search rankings",
-      "body": "Hi Chris,\n\nFollowing up on my note from earlier this week — I know you're busy managing operations at Cooling Advisors.\n\nI included your shop's live diagnostic audit file here:\n-> https://www.vantorxsolutions.com/audit/?id=pb_150\n\nI also wanted to leave you our direct demo line: (561) 813-8602.\n\nIf you call it from your cell phone right now, you can experience Ava (our AI phone receptionist) firsthand. She speaks naturally, triages customer inquiries, and books directly into your calendar without putting callers on hold.\n\nWould you be open to a quick 10-minute Zoom screen share this week to see how we've set this up for other businesses in your area?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 2,
-      "resendMessageId": "01a1f01b-d103-78af-a1cc-f321f5dd74ae",
-      "sent": true,
-      "dispatchedAt": "2026-11-18T19:21:57.305Z"
-    },
-    {
-      "id": "tx_163",
-      "company": "Texas Star Roofing",
-      "owner": "Dave",
-      "title": "Founder",
-      "email": "office@texasstarroofing.com",
-      "phone": "(972) 509-7570",
-      "city": "Plano, TX",
-      "trade": "Roofing",
-      "serviceCategory": "24/7 AI Phone Receptionist (Ava) and Storm Triage",
-      "subject": "Re: Quick question for Dave regarding Texas Star Roofing after-hours calls",
-      "body": "Hi Dave,\n\nFollowing up on my note from earlier this week — I know you're busy managing operations at Texas Star Roofing.\n\nI included your shop's live diagnostic audit file here:\n-> https://www.vantorxsolutions.com/audit/?id=tx_163\n\nI also wanted to leave you our direct demo line: (561) 813-8602.\n\nIf you call it from your cell phone right now, you can experience Ava (our AI phone receptionist) firsthand. She speaks naturally, triages customer inquiries, and books directly into your calendar without putting callers on hold.\n\nWould you be open to a quick 10-minute Zoom screen share this week to see how we've set this up for other businesses in your area?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 2,
-      "resendMessageId": "01a1f01b-d198-7bee-9820-b0f9f056fea5",
-      "sent": true,
-      "dispatchedAt": "2026-11-18T19:21:57.453Z"
     }
   ],
   "objectionCatalog": {
@@ -1969,6 +1969,6 @@
     "totalReps": 4,
     "certifiedLevel5": 4,
     "totalBossesDefeated": 32,
-    "lastRosterUpdate": "2026-12-01T20:53:27.960Z"
+    "lastRosterUpdate": "2026-12-03T18:43:43.600Z"
   }
 }

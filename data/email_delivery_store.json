@@ -1,16 +1,16 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-01T20:53:27.947Z",
+  "lastUpdated": "2026-12-03T18:43:43.588Z",
   "stats": {
-    "totalProcessed": 128,
-    "totalSent": 128,
+    "totalProcessed": 132,
+    "totalSent": 132,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
     "totalFailed": 0,
     "totalReplied": 0,
     "totalUnsubscribed": 0,
-    "deliveryRate": "1.6%",
+    "deliveryRate": "1.5%",
     "bounceRate": "0.0%",
     "complaintRate": "0.00%"
   },
@@ -1806,6 +1806,62 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-12-01T20:53:27.947Z"
+    },
+    "01a23d38-32a4-70da-935f-c9e5b97c0ab4": {
+      "id": "01a23d38-32a4-70da-935f-c9e5b97c0ab4",
+      "recipient": "info@tsroofingsystems.com",
+      "businessName": "T&S Roofing Systems",
+      "subject": "Final note regarding T&S Roofing Systems call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-03T18:43:42.932Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-03T18:43:42.932Z"
+    },
+    "01a23d38-3352-7032-baa7-64da170fa99c": {
+      "id": "01a23d38-3352-7032-baa7-64da170fa99c",
+      "recipient": "info@actionairconditioning.com",
+      "businessName": "Action Air Conditioning",
+      "subject": "Final note regarding Action Air Conditioning call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-03T18:43:43.107Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-03T18:43:43.107Z"
+    },
+    "01a23d38-344e-7ec7-a007-2b8391787a31": {
+      "id": "01a23d38-344e-7ec7-a007-2b8391787a31",
+      "recipient": "info@bayareaelectric.com",
+      "businessName": "Bay Area Electric",
+      "subject": "Final note regarding Bay Area Electric call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-03T18:43:43.359Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-03T18:43:43.359Z"
+    },
+    "01a23d38-3530-7f3e-b564-a4cd81f116be": {
+      "id": "01a23d38-3530-7f3e-b564-a4cd81f116be",
+      "recipient": "info@aircareheatingcooling.com",
+      "businessName": "Air Care Heating & Cooling",
+      "subject": "Final note regarding Air Care Heating & Cooling call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-03T18:43:43.588Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-03T18:43:43.588Z"
     }
   },
   "suppressions": [
@@ -3350,6 +3406,54 @@
       "timestamp": "2026-12-01T20:53:27.947Z",
       "details": {
         "subject": "Final note regarding Dade Super Cool call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796323422932_rl8r",
+      "emailId": "01a23d38-32a4-70da-935f-c9e5b97c0ab4",
+      "recipient": "info@tsroofingsystems.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-03T18:43:42.932Z",
+      "details": {
+        "subject": "Final note regarding T&S Roofing Systems call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796323423107_cobq",
+      "emailId": "01a23d38-3352-7032-baa7-64da170fa99c",
+      "recipient": "info@actionairconditioning.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-03T18:43:43.107Z",
+      "details": {
+        "subject": "Final note regarding Action Air Conditioning call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796323423359_cbpn",
+      "emailId": "01a23d38-344e-7ec7-a007-2b8391787a31",
+      "recipient": "info@bayareaelectric.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-03T18:43:43.359Z",
+      "details": {
+        "subject": "Final note regarding Bay Area Electric call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796323423588_15e2",
+      "emailId": "01a23d38-3530-7f3e-b564-a4cd81f116be",
+      "recipient": "info@aircareheatingcooling.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-03T18:43:43.588Z",
+      "details": {
+        "subject": "Final note regarding Air Care Heating & Cooling call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
