@@ -1,16 +1,16 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-05T18:55:46.220Z",
+  "lastUpdated": "2026-12-06T00:52:19.504Z",
   "stats": {
-    "totalProcessed": 148,
-    "totalSent": 148,
+    "totalProcessed": 153,
+    "totalSent": 153,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
     "totalFailed": 0,
     "totalReplied": 0,
     "totalUnsubscribed": 0,
-    "deliveryRate": "1.4%",
+    "deliveryRate": "1.3%",
     "bounceRate": "0.0%",
     "complaintRate": "0.00%"
   },
@@ -2086,6 +2086,76 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-12-05T18:55:46.220Z"
+    },
+    "01a248d6-5f60-72e9-ab95-2be016e91701": {
+      "id": "01a248d6-5f60-72e9-ab95-2be016e91701",
+      "recipient": "contact@allweathercontractors.com",
+      "businessName": "All Weather Contractors",
+      "subject": "Final note regarding All Weather Contractors call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-06T00:52:18.441Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-06T00:52:18.441Z"
+    },
+    "01a248d6-6028-7305-91b1-dc73c0dd6049": {
+      "id": "01a248d6-6028-7305-91b1-dc73c0dd6049",
+      "recipient": "service@coolingadvisors.com",
+      "businessName": "Cooling Advisors",
+      "subject": "Final note regarding Cooling Advisors call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-06T00:52:18.645Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-06T00:52:18.645Z"
+    },
+    "01a248d6-60ba-7922-8c8e-13a62d846584": {
+      "id": "01a248d6-60ba-7922-8c8e-13a62d846584",
+      "recipient": "office@texasstarroofing.com",
+      "businessName": "Texas Star Roofing",
+      "subject": "Final note regarding Texas Star Roofing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-06T00:52:18.792Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-06T00:52:18.792Z"
+    },
+    "01a248d6-61df-786b-b822-6ea1b416c756": {
+      "id": "01a248d6-61df-786b-b822-6ea1b416c756",
+      "recipient": "office@cloverelectric.com",
+      "businessName": "Clover Electric",
+      "subject": "Final note regarding Clover Electric call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-06T00:52:19.080Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-06T00:52:19.080Z"
+    },
+    "01a248d6-6389-72c9-8188-b359107e1a74": {
+      "id": "01a248d6-6389-72c9-8188-b359107e1a74",
+      "recipient": "info@johnmoore.com",
+      "businessName": "John Moore Services",
+      "subject": "Final note regarding John Moore Services call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-06T00:52:19.504Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-06T00:52:19.504Z"
     }
   },
   "suppressions": [
@@ -3870,6 +3940,66 @@
       "timestamp": "2026-12-05T18:55:46.220Z",
       "details": {
         "subject": "Final note regarding Greens Energy Services call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796518338441_nm0l",
+      "emailId": "01a248d6-5f60-72e9-ab95-2be016e91701",
+      "recipient": "contact@allweathercontractors.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-06T00:52:18.441Z",
+      "details": {
+        "subject": "Final note regarding All Weather Contractors call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796518338645_7mo2",
+      "emailId": "01a248d6-6028-7305-91b1-dc73c0dd6049",
+      "recipient": "service@coolingadvisors.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-06T00:52:18.645Z",
+      "details": {
+        "subject": "Final note regarding Cooling Advisors call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796518338792_jri2",
+      "emailId": "01a248d6-60ba-7922-8c8e-13a62d846584",
+      "recipient": "office@texasstarroofing.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-06T00:52:18.792Z",
+      "details": {
+        "subject": "Final note regarding Texas Star Roofing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796518339080_y5tz",
+      "emailId": "01a248d6-61df-786b-b822-6ea1b416c756",
+      "recipient": "office@cloverelectric.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-06T00:52:19.080Z",
+      "details": {
+        "subject": "Final note regarding Clover Electric call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796518339504_pv9t",
+      "emailId": "01a248d6-6389-72c9-8188-b359107e1a74",
+      "recipient": "info@johnmoore.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-06T00:52:19.504Z",
+      "details": {
+        "subject": "Final note regarding John Moore Services call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
