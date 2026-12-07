@@ -1,16 +1,16 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T00:04:07.364Z",
+  "lastUpdated": "2026-12-07T22:44:08.649Z",
   "stats": {
-    "totalProcessed": 154,
-    "totalSent": 154,
+    "totalProcessed": 166,
+    "totalSent": 166,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
     "totalFailed": 0,
     "totalReplied": 0,
     "totalUnsubscribed": 0,
-    "deliveryRate": "1.3%",
+    "deliveryRate": "1.2%",
     "bounceRate": "0.0%",
     "complaintRate": "0.00%"
   },
@@ -2170,6 +2170,174 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-12-07T00:04:07.364Z"
+    },
+    "01a252ad-b8e0-7c68-9ebd-36f67754c328": {
+      "id": "01a252ad-b8e0-7c68-9ebd-36f67754c328",
+      "recipient": "service@friendlyac.com",
+      "businessName": "Friendly A/C",
+      "subject": "Final note regarding Friendly A/C call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:06.552Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:06.552Z"
+    },
+    "01a252ad-b96f-75e9-88c0-8f8dd8534322": {
+      "id": "01a252ad-b96f-75e9-88c0-8f8dd8534322",
+      "recipient": "estimates@whaleroofing.com",
+      "businessName": "Whale Roofing & Construction",
+      "subject": "Final note regarding Whale Roofing & Construction call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:06.695Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:06.695Z"
+    },
+    "01a252ad-ba02-7311-9484-ab4728fd4674": {
+      "id": "01a252ad-ba02-7311-9484-ab4728fd4674",
+      "recipient": "service@ewingair.com",
+      "businessName": "Ewing & Ewing Air Conditioning",
+      "subject": "Final note regarding Ewing & Ewing Air Conditioning call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:06.845Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:06.845Z"
+    },
+    "01a252ad-baa0-7230-9e1d-62829e86b2c9": {
+      "id": "01a252ad-baa0-7230-9e1d-62829e86b2c9",
+      "recipient": "dispatch@misterplumberinc.com",
+      "businessName": "Mister Plumber Inc.",
+      "subject": "Final note regarding Mister Plumber Inc. call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:07.016Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:07.016Z"
+    },
+    "01a252ad-bb7e-76ba-bc3e-e290a22ac8f4": {
+      "id": "01a252ad-bb7e-76ba-bc3e-e290a22ac8f4",
+      "recipient": "info@allyearac.com",
+      "businessName": "All Year Cooling & Heating",
+      "subject": "Final note regarding All Year Cooling & Heating call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:07.220Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:07.220Z"
+    },
+    "01a252ad-bc66-7b38-9e26-5867a6f2f146": {
+      "id": "01a252ad-bc66-7b38-9e26-5867a6f2f146",
+      "recipient": "info@bestroofing.net",
+      "businessName": "Best Roofing",
+      "subject": "Final note regarding Best Roofing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:07.453Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:07.453Z"
+    },
+    "01a252ad-bcfb-74b3-a9a9-3532d405c2ef": {
+      "id": "01a252ad-bcfb-74b3-a9a9-3532d405c2ef",
+      "recipient": "dan@coolairusa.com",
+      "businessName": "Cool Air USA",
+      "subject": "Final note regarding Cool Air USA call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:07.605Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:07.605Z"
+    },
+    "01a252ad-be66-7baf-ad47-bde1dae99786": {
+      "id": "01a252ad-be66-7baf-ad47-bde1dae99786",
+      "recipient": "accounting@completecommercialrepair.com",
+      "businessName": "Complete Commercial Repair",
+      "subject": "Final note regarding Complete Commercial Repair call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:07.968Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:07.968Z"
+    },
+    "01a252ad-befc-7263-a349-273d7a02a68e": {
+      "id": "01a252ad-befc-7263-a349-273d7a02a68e",
+      "recipient": "info@thermalconcepts.com",
+      "businessName": "Thermal Concepts Inc.",
+      "subject": "Final note regarding Thermal Concepts Inc. call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:08.116Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:08.116Z"
+    },
+    "01a252ad-bfe2-7820-a143-81ed7ee413ac": {
+      "id": "01a252ad-bfe2-7820-a143-81ed7ee413ac",
+      "recipient": "sales@dadesupercoolac.com",
+      "businessName": "Dade Super Cool",
+      "subject": "Final note regarding Dade Super Cool call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:08.347Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:08.347Z"
+    },
+    "01a252ad-c052-7b09-b8b4-1ef9d1c864a1": {
+      "id": "01a252ad-c052-7b09-b8b4-1ef9d1c864a1",
+      "recipient": "herrellplumbing@gmail.com",
+      "businessName": "Herrell Plumbing",
+      "subject": "Re: Final note regarding Herrell Plumbing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:08.460Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:08.460Z"
+    },
+    "01a252ad-c102-7c5a-8650-724607b0508c": {
+      "id": "01a252ad-c102-7c5a-8650-724607b0508c",
+      "recipient": "info@greensenergy.com",
+      "businessName": "Greens Energy Services",
+      "subject": "Re: Final note regarding Greens Energy Services call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T22:44:08.649Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T22:44:08.649Z"
     }
   },
   "suppressions": [
@@ -4026,6 +4194,150 @@
       "timestamp": "2026-12-07T00:04:07.364Z",
       "details": {
         "subject": "Final note regarding Aaron's Electrical Service call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683446552_2sut",
+      "emailId": "01a252ad-b8e0-7c68-9ebd-36f67754c328",
+      "recipient": "service@friendlyac.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:06.552Z",
+      "details": {
+        "subject": "Final note regarding Friendly A/C call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683446695_bnrv",
+      "emailId": "01a252ad-b96f-75e9-88c0-8f8dd8534322",
+      "recipient": "estimates@whaleroofing.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:06.695Z",
+      "details": {
+        "subject": "Final note regarding Whale Roofing & Construction call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683446845_xfjl",
+      "emailId": "01a252ad-ba02-7311-9484-ab4728fd4674",
+      "recipient": "service@ewingair.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:06.845Z",
+      "details": {
+        "subject": "Final note regarding Ewing & Ewing Air Conditioning call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683447016_jcgf",
+      "emailId": "01a252ad-baa0-7230-9e1d-62829e86b2c9",
+      "recipient": "dispatch@misterplumberinc.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:07.016Z",
+      "details": {
+        "subject": "Final note regarding Mister Plumber Inc. call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683447220_e1mh",
+      "emailId": "01a252ad-bb7e-76ba-bc3e-e290a22ac8f4",
+      "recipient": "info@allyearac.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:07.220Z",
+      "details": {
+        "subject": "Final note regarding All Year Cooling & Heating call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683447453_eta1",
+      "emailId": "01a252ad-bc66-7b38-9e26-5867a6f2f146",
+      "recipient": "info@bestroofing.net",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:07.453Z",
+      "details": {
+        "subject": "Final note regarding Best Roofing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683447605_09t6",
+      "emailId": "01a252ad-bcfb-74b3-a9a9-3532d405c2ef",
+      "recipient": "dan@coolairusa.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:07.605Z",
+      "details": {
+        "subject": "Final note regarding Cool Air USA call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683447968_v08w",
+      "emailId": "01a252ad-be66-7baf-ad47-bde1dae99786",
+      "recipient": "accounting@completecommercialrepair.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:07.968Z",
+      "details": {
+        "subject": "Final note regarding Complete Commercial Repair call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683448116_2hoj",
+      "emailId": "01a252ad-befc-7263-a349-273d7a02a68e",
+      "recipient": "info@thermalconcepts.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:08.116Z",
+      "details": {
+        "subject": "Final note regarding Thermal Concepts Inc. call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683448347_ir07",
+      "emailId": "01a252ad-bfe2-7820-a143-81ed7ee413ac",
+      "recipient": "sales@dadesupercoolac.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:08.347Z",
+      "details": {
+        "subject": "Final note regarding Dade Super Cool call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683448460_kuby",
+      "emailId": "01a252ad-c052-7b09-b8b4-1ef9d1c864a1",
+      "recipient": "herrellplumbing@gmail.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:08.460Z",
+      "details": {
+        "subject": "Re: Final note regarding Herrell Plumbing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796683448649_4bdf",
+      "emailId": "01a252ad-c102-7c5a-8650-724607b0508c",
+      "recipient": "info@greensenergy.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T22:44:08.649Z",
+      "details": {
+        "subject": "Re: Final note regarding Greens Energy Services call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
