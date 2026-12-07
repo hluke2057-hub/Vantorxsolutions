@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T00:52:19.504Z",
+  "lastUpdated": "2026-12-07T00:04:07.364Z",
   "stats": {
-    "totalProcessed": 153,
-    "totalSent": 153,
+    "totalProcessed": 154,
+    "totalSent": 154,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
@@ -2156,6 +2156,20 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-12-06T00:52:19.504Z"
+    },
+    "01a24dd0-9e2e-7893-931f-60e1dd0f60a2": {
+      "id": "01a24dd0-9e2e-7893-931f-60e1dd0f60a2",
+      "recipient": "info@aaronselectricalservice.com",
+      "businessName": "Aaron's Electrical Service",
+      "subject": "Final note regarding Aaron's Electrical Service call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-07T00:04:07.364Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-07T00:04:07.364Z"
     }
   },
   "suppressions": [
@@ -4000,6 +4014,18 @@
       "timestamp": "2026-12-06T00:52:19.504Z",
       "details": {
         "subject": "Final note regarding John Moore Services call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796601847364_sal4",
+      "emailId": "01a24dd0-9e2e-7893-931f-60e1dd0f60a2",
+      "recipient": "info@aaronselectricalservice.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-07T00:04:07.364Z",
+      "details": {
+        "subject": "Final note regarding Aaron's Electrical Service call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
