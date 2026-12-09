@@ -1,6 +1,6 @@
 {
   "version": "5.1.0",
-  "lastUpdated": "2026-12-08T20:46:51.247Z",
+  "lastUpdated": "2026-12-09T20:34:31.277Z",
   "systemStatus": {
     "mode": "24/7 Multi-Service Autonomous Engine",
     "autoSenderStatus": "RUNNING",
@@ -30,7 +30,7 @@
     "zoomCtaTarget": "10-Minute Live Interactive Demo"
   },
   "metrics": {
-    "totalSent": 1255,
+    "totalSent": 1259,
     "totalOpened": 0,
     "totalUnopened48h": 0,
     "totalReplied": 0,
@@ -40,9 +40,9 @@
     "overallOpenRate": "0.0%",
     "overallReplyRate": "0.0%",
     "zoomBookingRate": "0.0%",
-    "todaySent": 15,
+    "todaySent": 4,
     "dailyLimit": 100,
-    "todayRemaining": 85
+    "todayRemaining": 96
   },
   "pitchVariants": [
     {
@@ -180,6 +180,76 @@
   ],
   "inboundResponses": [],
   "recentDispatches": [
+    {
+      "id": "hou_193",
+      "company": "Aaron's Electrical Service",
+      "owner": "Aaron",
+      "title": "Master Electrician",
+      "email": "info@aaronselectricalservice.com",
+      "phone": "(832) 791-2935",
+      "city": "Spring, TX",
+      "trade": "Electrical",
+      "serviceCategory": "24/7 AI Phone Receptionist (Ava)",
+      "subject": "Re: Final note regarding Aaron's Electrical Service call capture",
+      "body": "Hi Aaron,\n\nFollowing up on my note from earlier this week — I know you're busy managing operations at Aaron's Electrical Service.\n\nI included your shop's live diagnostic audit file here:\n-> https://www.vantorxsolutions.com/audit/?id=hou_193\n\nI also wanted to leave you our direct demo line: (561) 813-8602.\n\nIf you call it from your cell phone right now, you can experience Ava (our AI phone receptionist) firsthand. She speaks naturally, triages customer inquiries, and books directly into your calendar without putting callers on hold.\n\nWould you be open to a quick 10-minute Zoom screen share this week to see how we've set this up for other businesses in your area?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "touch": 2,
+      "resendMessageId": "01a25c83-cb36-72ef-8394-4ec62f852c53",
+      "sent": true,
+      "dispatchedAt": "2026-12-09T20:34:30.863Z"
+    },
+    {
+      "id": "az_249",
+      "company": "Turn It On Electric",
+      "owner": "Shane",
+      "title": "President",
+      "email": "service@turnitonelectric.com",
+      "phone": "(602) 884-8629",
+      "city": "Phoenix, AZ",
+      "trade": "Electrical",
+      "serviceCategory": "24/7 AI Phone Receptionist (Ava)",
+      "subject": "Final note regarding Turn It On Electric call capture",
+      "body": "Hi Shane,\n\nSaw your solid reputation in Phoenix, AZ — congrats on building a trusted local brand.\n\nI was auditing local Electrical providers in Phoenix, AZ and noticed that after 5:00 PM and on weekends, customer calls either hit an answering service or go straight to voicemail.\n\nIn Electrical, customers needing prompt service almost never wait for a callback — they hang up and call the next competitor who answers. We calculated that missing just 2–3 after-hours or overflow calls a week costs Turn It On Electric roughly $8,500/mo in lost jobs.\n\nI put together your confidential live diagnostic file here:\n-> https://www.vantorxsolutions.com/audit/?id=az_249\n\nWe built Ava, an AI phone receptionist designed specifically for service businesses:\n1. Answers in 1 ring, 24/7/365, with natural human conversation\n2. Triages urgent requests vs. general inquiries\n3. Books appointments directly into your Google / Outlook calendar\n4. Sends priority SMS alerts directly to your on-call team or cell phone\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you how Ava handles a live call test?\n\nYou can also test Ava live right now from your cell phone at (561) 813-8602.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "touch": 1,
+      "resendMessageId": "01a25c83-cb6d-7e12-a856-c5b196a5a21f",
+      "sent": true,
+      "dispatchedAt": "2026-12-09T20:34:30.989Z"
+    },
+    {
+      "id": "fl_se_003",
+      "company": "Del-Air Heating & Air Conditioning",
+      "owner": "Rick Welter",
+      "title": "President & CEO",
+      "email": "service@delair.com",
+      "phone": "(844) 909-3003",
+      "city": "Boca Raton, FL",
+      "trade": "HVAC",
+      "serviceCategory": "Full Digital Infrastructure (Ava + Webflow + Speed-to-Lead)",
+      "subject": "Final note regarding Del-Air Heating & Air Conditioning call capture",
+      "body": "Hi Rick Welter,\n\nSaw your solid reputation in Boca Raton, FL — congrats on building a trusted local brand.\n\nI was auditing local HVAC providers in Boca Raton, FL and noticed that after 5:00 PM and on weekends, customer calls either hit an answering service or go straight to voicemail.\n\nIn HVAC, customers needing prompt service almost never wait for a callback — they hang up and call the next competitor who answers. We calculated that missing just 2–3 after-hours or overflow calls a week costs Del-Air Heating & Air Conditioning roughly $14,200/mo in lost jobs.\n\nI put together your confidential live diagnostic file here:\n-> https://www.vantorxsolutions.com/audit/?id=fl_se_003\n\nWe built Ava, an AI phone receptionist designed specifically for service businesses:\n1. Answers in 1 ring, 24/7/365, with natural human conversation\n2. Triages urgent requests vs. general inquiries\n3. Books appointments directly into your Google / Outlook calendar\n4. Sends priority SMS alerts directly to your on-call team or cell phone\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you how Ava handles a live call test?\n\nYou can also test Ava live right now from your cell phone at (561) 813-8602.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "estLoss": "$14,200/mo",
+      "touch": 1,
+      "resendMessageId": "01a25c83-cc46-776e-a16d-cc8044b9e8e7",
+      "sent": true,
+      "dispatchedAt": "2026-12-09T20:34:31.193Z"
+    },
+    {
+      "id": "fl_se_006",
+      "company": "Whale Roofing & Construction",
+      "owner": "Team",
+      "title": "Owner / Principal",
+      "email": "estimates@whaleroofing.com",
+      "phone": "(561) 778-7800",
+      "city": "Boca Raton, FL",
+      "trade": "Roofing",
+      "serviceCategory": "24/7 AI Phone Receptionist (Ava) and Storm Triage",
+      "subject": "Final note regarding Whale Roofing & Construction call capture",
+      "body": "Hi Team,\n\nSaw your solid reputation in Boca Raton, FL — congrats on building a trusted local brand.\n\nI was auditing local Roofing providers in Boca Raton, FL and noticed that after 5:00 PM and on weekends, customer calls either hit an answering service or go straight to voicemail.\n\nIn Roofing, customers needing prompt service almost never wait for a callback — they hang up and call the next competitor who answers. We calculated that missing just 2–3 after-hours or overflow calls a week costs Whale Roofing & Construction roughly $12,500/mo in lost jobs.\n\nI put together your confidential live diagnostic file here:\n-> https://www.vantorxsolutions.com/audit/?id=fl_se_006\n\nWe built Ava, an AI phone receptionist designed specifically for service businesses:\n1. Answers in 1 ring, 24/7/365, with natural human conversation\n2. Triages urgent requests vs. general inquiries\n3. Books appointments directly into your Google / Outlook calendar\n4. Sends priority SMS alerts directly to your on-call team or cell phone\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you how Ava handles a live call test?\n\nYou can also test Ava live right now from your cell phone at (561) 813-8602.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "estLoss": "$12,500/mo",
+      "touch": 1,
+      "resendMessageId": "01a25c83-ccca-7cd0-8f73-f503cd195d71",
+      "sent": true,
+      "dispatchedAt": "2026-12-09T20:34:31.268Z"
+    },
     {
       "id": "md_069",
       "company": "T&S Roofing Systems",
@@ -1830,74 +1900,6 @@
       "resendMessageId": "01a2045c-0c8e-77de-a1b9-f2d83a0601ef",
       "sent": true,
       "dispatchedAt": "2026-11-22T17:44:31.201Z"
-    },
-    {
-      "id": "nfl_127",
-      "company": "All Weather Contractors",
-      "owner": "Dan",
-      "title": "General Manager",
-      "email": "contact@allweathercontractors.com",
-      "phone": "(904) 781-7060",
-      "city": "Jacksonville, FL",
-      "trade": "HVAC",
-      "serviceCategory": "Scale Enterprise Tier (,297/mo)",
-      "subject": "Final note regarding All Weather Contractors call capture",
-      "body": "Hi Dan,\n\nI haven't heard back, so I assume you're either completely satisfied with your current call capture setup or simply swamped right now.\n\nBefore I close out your audit file for Jacksonville, FL, I wanted to share your complete diagnostic numbers and live pricing architecture:\n-> https://www.vantorxsolutions.com/audit/?id=nfl_127\n\nIf you ever want to plug the $8,500/mo leak from missed calls or test our AI receptionist, you can always test Ava 24/7 at (561) 813-8602 or grab 15 minutes on my calendar.\n\nWishing you and the team at All Weather Contractors a great season.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 3,
-      "resendMessageId": "01a1ffea-cecd-7e38-bc38-0f89ab6fdfd0",
-      "sent": true,
-      "dispatchedAt": "2026-11-21T21:02:20.929Z"
-    },
-    {
-      "id": "pb_142",
-      "company": "Target Air Conditioning",
-      "owner": "Frank",
-      "title": "President",
-      "email": "frank@targetairconditioning.com",
-      "phone": "(239) 540-0909",
-      "city": "Cape Coral, FL",
-      "trade": "HVAC",
-      "serviceCategory": "LeadFlow 90-Second SMS Speed-to-Lead",
-      "subject": "Final note regarding Target Air Conditioning call capture",
-      "body": "Hi Frank,\n\nI haven't heard back, so I assume you're either completely satisfied with your current call capture setup or simply swamped right now.\n\nBefore I close out your audit file for Cape Coral, FL, I wanted to share your complete diagnostic numbers and live pricing architecture:\n-> https://www.vantorxsolutions.com/audit/?id=pb_142\n\nIf you ever want to plug the $8,500/mo leak from missed calls or test our AI receptionist, you can always test Ava 24/7 at (561) 813-8602 or grab 15 minutes on my calendar.\n\nWishing you and the team at Target Air Conditioning a great season.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 3,
-      "resendMessageId": "01a1ffea-cf9c-72f6-bdce-e8c9a66cea3e",
-      "sent": true,
-      "dispatchedAt": "2026-11-21T21:02:21.138Z"
-    },
-    {
-      "id": "pb_150",
-      "company": "Cooling Advisors",
-      "owner": "Chris",
-      "title": "Managing Partner",
-      "email": "service@coolingadvisors.com",
-      "phone": "(561) 899-7359",
-      "city": "West Palm Beach, FL",
-      "trade": "HVAC",
-      "serviceCategory": "AEO Engine (ChatGPT & Apple Search Optimization)",
-      "subject": "Final note regarding Cooling Advisors call capture",
-      "body": "Hi Chris,\n\nI haven't heard back, so I assume you're either completely satisfied with your current call capture setup or simply swamped right now.\n\nBefore I close out your audit file for West Palm Beach, FL, I wanted to share your complete diagnostic numbers and live pricing architecture:\n-> https://www.vantorxsolutions.com/audit/?id=pb_150\n\nIf you ever want to plug the $8,500/mo leak from missed calls or test our AI receptionist, you can always test Ava 24/7 at (561) 813-8602 or grab 15 minutes on my calendar.\n\nWishing you and the team at Cooling Advisors a great season.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 3,
-      "resendMessageId": "01a1ffea-d20d-7400-822a-4db006baa448",
-      "sent": true,
-      "dispatchedAt": "2026-11-21T21:02:21.760Z"
-    },
-    {
-      "id": "tx_163",
-      "company": "Texas Star Roofing",
-      "owner": "Dave",
-      "title": "Founder",
-      "email": "office@texasstarroofing.com",
-      "phone": "(972) 509-7570",
-      "city": "Plano, TX",
-      "trade": "Roofing",
-      "serviceCategory": "24/7 AI Phone Receptionist (Ava) and Storm Triage",
-      "subject": "Final note regarding Texas Star Roofing call capture",
-      "body": "Hi Dave,\n\nI haven't heard back, so I assume you're either completely satisfied with your current call capture setup or simply swamped right now.\n\nBefore I close out your audit file for Plano, TX, I wanted to share your complete diagnostic numbers and live pricing architecture:\n-> https://www.vantorxsolutions.com/audit/?id=tx_163\n\nIf you ever want to plug the $8,500/mo leak from missed calls or test our AI receptionist, you can always test Ava 24/7 at (561) 813-8602 or grab 15 minutes on my calendar.\n\nWishing you and the team at Texas Star Roofing a great season.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 3,
-      "resendMessageId": "01a1ffea-d290-7b1c-89f1-fc42964521a0",
-      "sent": true,
-      "dispatchedAt": "2026-11-21T21:02:21.891Z"
     }
   ],
   "objectionCatalog": {
@@ -1965,6 +1967,6 @@
     "totalReps": 4,
     "certifiedLevel5": 4,
     "totalBossesDefeated": 32,
-    "lastRosterUpdate": "2026-12-08T20:46:51.250Z"
+    "lastRosterUpdate": "2026-12-09T20:34:31.280Z"
   }
 }

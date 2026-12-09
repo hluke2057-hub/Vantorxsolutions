@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T20:46:51.238Z",
+  "lastUpdated": "2026-12-09T20:34:31.266Z",
   "stats": {
-    "totalProcessed": 181,
-    "totalSent": 181,
+    "totalProcessed": 185,
+    "totalSent": 185,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
@@ -2548,6 +2548,62 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-12-08T20:46:51.238Z"
+    },
+    "01a25c83-cb36-72ef-8394-4ec62f852c53": {
+      "id": "01a25c83-cb36-72ef-8394-4ec62f852c53",
+      "recipient": "info@aaronselectricalservice.com",
+      "businessName": "Aaron's Electrical Service",
+      "subject": "Re: Final note regarding Aaron's Electrical Service call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-09T20:34:30.861Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-09T20:34:30.861Z"
+    },
+    "01a25c83-cb6d-7e12-a856-c5b196a5a21f": {
+      "id": "01a25c83-cb6d-7e12-a856-c5b196a5a21f",
+      "recipient": "service@turnitonelectric.com",
+      "businessName": "Turn It On Electric",
+      "subject": "Final note regarding Turn It On Electric call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-09T20:34:30.917Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-09T20:34:30.917Z"
+    },
+    "01a25c83-cc46-776e-a16d-cc8044b9e8e7": {
+      "id": "01a25c83-cc46-776e-a16d-cc8044b9e8e7",
+      "recipient": "service@delair.com",
+      "businessName": "Del-Air Heating & Air Conditioning",
+      "subject": "Final note regarding Del-Air Heating & Air Conditioning call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-09T20:34:31.191Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-09T20:34:31.191Z"
+    },
+    "01a25c83-ccca-7cd0-8f73-f503cd195d71": {
+      "id": "01a25c83-ccca-7cd0-8f73-f503cd195d71",
+      "recipient": "estimates@whaleroofing.com",
+      "businessName": "Whale Roofing & Construction",
+      "subject": "Final note regarding Whale Roofing & Construction call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-09T20:34:31.266Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-09T20:34:31.266Z"
     }
   },
   "suppressions": [
@@ -4728,6 +4784,54 @@
       "timestamp": "2026-12-08T20:46:51.238Z",
       "details": {
         "subject": "Final note regarding Lyons Roofing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796848470861_f6rd",
+      "emailId": "01a25c83-cb36-72ef-8394-4ec62f852c53",
+      "recipient": "info@aaronselectricalservice.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-09T20:34:30.861Z",
+      "details": {
+        "subject": "Re: Final note regarding Aaron's Electrical Service call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796848470917_5zp0",
+      "emailId": "01a25c83-cb6d-7e12-a856-c5b196a5a21f",
+      "recipient": "service@turnitonelectric.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-09T20:34:30.917Z",
+      "details": {
+        "subject": "Final note regarding Turn It On Electric call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796848471191_dc3p",
+      "emailId": "01a25c83-cc46-776e-a16d-cc8044b9e8e7",
+      "recipient": "service@delair.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-09T20:34:31.191Z",
+      "details": {
+        "subject": "Final note regarding Del-Air Heating & Air Conditioning call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1796848471266_rat5",
+      "emailId": "01a25c83-ccca-7cd0-8f73-f503cd195d71",
+      "recipient": "estimates@whaleroofing.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-09T20:34:31.266Z",
+      "details": {
+        "subject": "Final note regarding Whale Roofing & Construction call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
