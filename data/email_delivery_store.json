@@ -1,16 +1,16 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-09T20:34:31.266Z",
+  "lastUpdated": "2026-12-11T19:18:22.675Z",
   "stats": {
-    "totalProcessed": 185,
-    "totalSent": 185,
+    "totalProcessed": 193,
+    "totalSent": 193,
     "totalDelivered": 2,
     "totalBounced": 0,
     "totalSuppressed": 1,
     "totalFailed": 0,
     "totalReplied": 0,
     "totalUnsubscribed": 0,
-    "deliveryRate": "1.1%",
+    "deliveryRate": "1.0%",
     "bounceRate": "0.0%",
     "complaintRate": "0.00%"
   },
@@ -2604,6 +2604,118 @@
       "suppressionOrigin": null,
       "source": "cloud_outbound_engine",
       "lastUpdatedAt": "2026-12-09T20:34:31.266Z"
+    },
+    "01a2668a-ca07-750d-923d-8ff72d1b5a5a": {
+      "id": "01a2668a-ca07-750d-923d-8ff72d1b5a5a",
+      "recipient": "herrellplumbing@gmail.com",
+      "businessName": "Herrell Plumbing",
+      "subject": "Final note regarding Herrell Plumbing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-11T19:18:21.488Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-11T19:18:21.488Z"
+    },
+    "01a2668a-ca8a-7665-872d-9bfc3b55a8ff": {
+      "id": "01a2668a-ca8a-7665-872d-9bfc3b55a8ff",
+      "recipient": "info@greensenergy.com",
+      "businessName": "Greens Energy Services",
+      "subject": "Final note regarding Greens Energy Services call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-11T19:18:21.619Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-11T19:18:21.619Z"
+    },
+    "01a2668a-cb10-75a6-b60b-f56f8475077a": {
+      "id": "01a2668a-cb10-75a6-b60b-f56f8475077a",
+      "recipient": "admin@drymore.com",
+      "businessName": "DryMore Company",
+      "subject": "Re: Final note regarding DryMore Company call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-11T19:18:21.768Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-11T19:18:21.768Z"
+    },
+    "01a2668a-cbf1-7e5a-a232-ef546a918a55": {
+      "id": "01a2668a-cbf1-7e5a-a232-ef546a918a55",
+      "recipient": "justin@morrowmechanical.com",
+      "businessName": "Morrow Mechanical",
+      "subject": "Re: Final note regarding Morrow Mechanical call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-11T19:18:21.976Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-11T19:18:21.976Z"
+    },
+    "01a2668a-cc59-7c54-bf20-4e0971cab0de": {
+      "id": "01a2668a-cc59-7c54-bf20-4e0971cab0de",
+      "recipient": "customercare@rsandrews.com",
+      "businessName": "R.S. Andrews",
+      "subject": "Re: Final note regarding R.S. Andrews call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-11T19:18:22.081Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-11T19:18:22.081Z"
+    },
+    "01a2668a-cd9f-732c-9327-b7de83c362d4": {
+      "id": "01a2668a-cd9f-732c-9327-b7de83c362d4",
+      "recipient": "office@morningsideplumbing.com",
+      "businessName": "Morningside Plumbing",
+      "subject": "Re: Final note regarding Morningside Plumbing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-11T19:18:22.406Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-11T19:18:22.406Z"
+    },
+    "01a2668a-ce42-7b49-8efe-13b4357c8997": {
+      "id": "01a2668a-ce42-7b49-8efe-13b4357c8997",
+      "recipient": "dispatch@parkersons.com",
+      "businessName": "Parker & Sons",
+      "subject": "Re: Final note regarding Parker & Sons call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-11T19:18:22.571Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-11T19:18:22.571Z"
+    },
+    "01a2668a-ceaa-7823-a3e2-e4342ee39994": {
+      "id": "01a2668a-ceaa-7823-a3e2-e4342ee39994",
+      "recipient": "sales@lyonsroofing.com",
+      "businessName": "Lyons Roofing",
+      "subject": "Re: Final note regarding Lyons Roofing call capture",
+      "sender": "Luke <luke@vantorxsolutions.com>",
+      "sentAt": "2026-12-11T19:18:22.675Z",
+      "status": "sent",
+      "verificationStatus": "VALID",
+      "failureReason": null,
+      "suppressionOrigin": null,
+      "source": "cloud_outbound_engine",
+      "lastUpdatedAt": "2026-12-11T19:18:22.675Z"
     }
   },
   "suppressions": [
@@ -4832,6 +4944,102 @@
       "timestamp": "2026-12-09T20:34:31.266Z",
       "details": {
         "subject": "Final note regarding Whale Roofing & Construction call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1797016701488_qiai",
+      "emailId": "01a2668a-ca07-750d-923d-8ff72d1b5a5a",
+      "recipient": "herrellplumbing@gmail.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-11T19:18:21.488Z",
+      "details": {
+        "subject": "Final note regarding Herrell Plumbing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1797016701619_6rpv",
+      "emailId": "01a2668a-ca8a-7665-872d-9bfc3b55a8ff",
+      "recipient": "info@greensenergy.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-11T19:18:21.619Z",
+      "details": {
+        "subject": "Final note regarding Greens Energy Services call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1797016701768_c848",
+      "emailId": "01a2668a-cb10-75a6-b60b-f56f8475077a",
+      "recipient": "admin@drymore.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-11T19:18:21.768Z",
+      "details": {
+        "subject": "Re: Final note regarding DryMore Company call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1797016701976_fpr1",
+      "emailId": "01a2668a-cbf1-7e5a-a232-ef546a918a55",
+      "recipient": "justin@morrowmechanical.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-11T19:18:21.976Z",
+      "details": {
+        "subject": "Re: Final note regarding Morrow Mechanical call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1797016702081_dwbj",
+      "emailId": "01a2668a-cc59-7c54-bf20-4e0971cab0de",
+      "recipient": "customercare@rsandrews.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-11T19:18:22.081Z",
+      "details": {
+        "subject": "Re: Final note regarding R.S. Andrews call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1797016702406_wh9s",
+      "emailId": "01a2668a-cd9f-732c-9327-b7de83c362d4",
+      "recipient": "office@morningsideplumbing.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-11T19:18:22.406Z",
+      "details": {
+        "subject": "Re: Final note regarding Morningside Plumbing call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1797016702571_6izc",
+      "emailId": "01a2668a-ce42-7b49-8efe-13b4357c8997",
+      "recipient": "dispatch@parkersons.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-11T19:18:22.571Z",
+      "details": {
+        "subject": "Re: Final note regarding Parker & Sons call capture",
+        "sender": "Luke <luke@vantorxsolutions.com>",
+        "failureReason": null
+      }
+    },
+    {
+      "id": "evt_1797016702675_awqy",
+      "emailId": "01a2668a-ceaa-7823-a3e2-e4342ee39994",
+      "recipient": "sales@lyonsroofing.com",
+      "type": "email.sent",
+      "timestamp": "2026-12-11T19:18:22.675Z",
+      "details": {
+        "subject": "Re: Final note regarding Lyons Roofing call capture",
         "sender": "Luke <luke@vantorxsolutions.com>",
         "failureReason": null
       }
