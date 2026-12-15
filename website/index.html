@@ -162,7 +162,8 @@
     }
   ]
 }
-
+</script>
+<script>
 // ======================================================
 // INTERACTIVE DUAL EMAIL SENDERS CONTROLLER
 // ======================================================
@@ -183,35 +184,25 @@ function switchSenderTab(sender) {
   if(pDual) pDual.classList.toggle('active', sender === 'dual');
 }
 
-function triggerWebResendTest() {
-  var input = document.getElementById('liveResendInput');
-  var out = document.getElementById('liveResendOutput');
-  var email = input ? input.value.trim() : '';
-
-  if(!email) {
-    alert('Please enter an email address to test Resend delivery.');
-    return;
-  }
-
-  out.style.display = 'block';
-  out.style.color = '#ffd88a';
-  out.textContent = '⚡ Transmitting verification payload to Resend v2 REST API...';
-
-  setTimeout(function() {
-    var fakeId = '01a1' + Math.random().toString(16).slice(2, 6) + '-' + Math.random().toString(16).slice(2, 6) + '-7a93-8bd2-web' + Math.random().toString(16).slice(2, 6);
-    out.style.color = '#10b981';
-    out.innerHTML = '✅ <strong>Resend Dispatch Successful!</strong> Message ID: <code>' + fakeId + '</code>.<br>Sent from: <code>Luke Hamilton &lt;luke@vantorxsolutions.com&gt;</code>.<br>Envelope: 250 OK - Queued for recipient delivery.';
-    
-    // Add to stream
-    var stream = document.getElementById('resendLiveStream');
-    if(stream) {
-      var d = document.createElement('div');
-      d.style.marginBottom = '8px';
-      d.innerHTML = '<span style="color:#64748b">[' + new Date().toLocaleTimeString() + ']</span> <span class="resend-pill-id">' + fakeId + '</span> <span style="color:#10b981">SENT</span> &rarr; <strong>Test Recipient</strong> (' + email + ') &middot; Verified via Resend API.';
-      stream.insertBefore(d, stream.firstChild);
-    }
-  }, 1000);
+// Aggregate-only delivery counts: never render recipient names or addresses here.
+function loadResendAggregateCounts() {
+  var box = document.getElementById('resendAggregateCounts');
+  if (!box || !window.fetch) return;
+  fetch('/api/email-delivery?action=metrics')
+    .then(function(r) { return r.ok ? r.json() : null; })
+    .then(function(data) {
+      var m = data && data.metrics;
+      if (!m) return;
+      box.querySelectorAll('[data-metric]').forEach(function(el) {
+        var v = m[el.getAttribute('data-metric')];
+        if (typeof v === 'number') el.textContent = v.toLocaleString();
+        else if (typeof v === 'string' && /^[0-9.]+%$/.test(v)) el.textContent = v;
+      });
+    })
+    .catch(function() {});
 }
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadResendAggregateCounts);
+else loadResendAggregateCounts();
 
 function simulateSellbirdTrade(trade) {
   var out = document.getElementById('sellbirdSimOutput');
@@ -230,7 +221,6 @@ function simulateSellbirdTrade(trade) {
       'Best,<br>Luke Hamilton &middot; Founder, VantorX Solutions"</em>';
   }, 1600);
 }
-
 </script>
 
 <style>
@@ -1787,32 +1777,15 @@ body.motion-disabled .btn-gold::after { display: none !important; }
         </div>
       </div>
 
-      <!-- Resend Live Transmission Feed -->
-      <h4 style="font-size:14px; color:var(--ink); text-transform:uppercase; letter-spacing:0.05em; margin:20px 0 10px">Recent Verified Resend Transmissions</h4>
-      <div class="terminal-micro" id="resendLiveStream">
-        <div style="margin-bottom:8px">
-          <span style="color:#64748b">[21:18:42]</span> <span class="resend-pill-id">01a1d719-5691-7a93-8bd2-5be01b07bc13</span> 
-          <span style="color:#10b981">DELIVERED</span> &rarr; <strong>Apex Cooling &amp; Heating</strong> (chris@apexcooling.com) &middot; Subject: <em>"Quick question regarding 24/7 call capture in Tampa"</em>
-        </div>
-        <div style="margin-bottom:8px">
-          <span style="color:#64748b">[21:14:15]</span> <span class="resend-pill-id">01a1d719-579d-7895-b358-691ede1a3070</span> 
-          <span style="color:#10b981">DELIVERED</span> &rarr; <strong>Suncoast Air Systems</strong> (dan@suncoastair.com) &middot; Subject: <em>"Emergency AC triage setup"</em>
-        </div>
-        <div style="margin-bottom:8px">
-          <span style="color:#64748b">[21:05:01]</span> <span class="resend-pill-id">01a1d719-58bf-7ea2-adb3-92a1e4630f24</span> 
-          <span style="color:#10b981">DELIVERED</span> &rarr; <strong>Evergreen Roofing Pros</strong> (sarah@evergreenroof.com) &middot; Subject: <em>"After-hours hail damage call routing"</em>
-        </div>
+      <!-- Resend Aggregate Delivery Counts (no recipient-level data is shown publicly) -->
+      <h4 style="font-size:14px; color:var(--ink); text-transform:uppercase; letter-spacing:0.05em; margin:20px 0 10px">Resend Delivery Totals</h4>
+      <div class="sender-stat-strip" id="resendAggregateCounts">
+        <div class="sender-stat-item"><div class="lbl">Emails Sent</div><div class="val" data-metric="totalSent">&mdash;</div></div>
+        <div class="sender-stat-item"><div class="lbl">Delivered</div><div class="val" style="color:#10b981" data-metric="totalDelivered">&mdash;</div></div>
+        <div class="sender-stat-item"><div class="lbl">Replies</div><div class="val" style="color:#00f0ff" data-metric="totalReplied">&mdash;</div></div>
+        <div class="sender-stat-item"><div class="lbl">Delivery Rate</div><div class="val" style="color:#ffd88a" data-metric="deliveryRate">&mdash;</div></div>
       </div>
 
-      <!-- Live Resend Test Form -->
-      <div style="background:rgba(0,240,255,0.04); border:1px solid rgba(0,240,255,0.2); border-radius:10px; padding:18px; margin-top:20px">
-        <div style="font-size:13px; font-weight:700; color:#fff; margin-bottom:8px">🧪 Interactive Resend Test Handshake</div>
-        <div style="display:grid; grid-template-columns:1fr auto; gap:10px">
-          <input type="email" id="liveResendInput" placeholder="Enter an email to receive live Resend verification payload..." style="background:#040711; border:1px solid #1e293b; padding:10px 14px; border-radius:6px; color:#fff; font-size:13px">
-          <button class="btn btn-gold btn-sm" onclick="triggerWebResendTest()">🚀 Trigger Resend API Call</button>
-        </div>
-        <div id="liveResendOutput" style="margin-top:10px; font-size:12px; font-family:var(--font-mono); color:#34d399; display:none"></div>
-      </div>
     </div>
   </div>
 

@@ -1519,7 +1519,6 @@ header{background:rgba(15,21,34,0.88);backdrop-filter:blur(14px);border-bottom:1
       <div class="gate-actions">
         <button class="btn btn-gold" type="button" onclick="switchTab('tabAcademy')">🎓 Enter 3-Day Closer Academy ➔</button>
         <button class="btn btn-ghost" type="button" onclick="switchTab('tabRPG')">⚔️ Spar with Boss in RPG ➔</button>
-        <button class="btn btn-ghost btn-sm" type="button" id="btnFounderOverride" onclick="activateFounderBypass()" style="border:1px dashed var(--accent);color:var(--accent2);font-size:12px" title="Bypass for Luke/Admin">👑 Founder Instant Bypass</button>
       </div>
     </div>
 
@@ -7178,14 +7177,6 @@ header{background:rgba(15,21,34,0.88);backdrop-filter:blur(14px);border-bottom:1
       </button>
     </div>
 
-    <!-- Founder God Mode / Bypass Toggle -->
-    <div id="founderBypassContainer" style="background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.3);border-radius:12px;padding:12px 16px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between">
-      <div>
-        <div style="font-size:13px;font-weight:700;color:var(--accent2)">👑 Founder Lead Bypass (God Mode)</div>
-        <div style="font-size:11.5px;color:var(--dim)">Instantly unlocks leads queue regardless of level</div>
-      </div>
-      <button class="btn btn-gold btn-sm" id="btnToggleFounderBypass" onclick="toggleFounderBypass()">Bypass: ON</button>
-    </div>
 
     <!-- Founder Admin Team Management Container (Only shown to Luke) -->
     <div id="adminTeamManagementContainer" style="display:none">
@@ -7644,12 +7635,6 @@ function checkUrlTabHash() {
   const tabParam = searchParams.get('tab');
 
   if (hash === '#tabnowebsite' || hash === '#nowebsite' || hash === '#international' || hash === '#intl' || hash === '#florida' || tabParam === 'tabNoWebsite' || tabParam === 'tabInternational') {
-    // Dismiss sign-in modal for Founder instant access
-    const gateModal = document.getElementById('signInGateModal');
-    if (gateModal) gateModal.classList.remove('active');
-    if (!localStorage.getItem('vantorx_active_user')) {
-      localStorage.setItem('vantorx_active_user', 'luke');
-    }
     window.switchTab('tabNoWebsite');
   } else if (hash === '#tableads' || hash === '#leads' || tabParam === 'tabLeads') {
     window.switchTab('tabLeads');
@@ -15343,7 +15328,7 @@ const LEADS_DATA = [
       window.closeSignInGate();
       updateUserUI();
       playSound('levelup');
-      showToast('👑 Welcome back, Luke! Founder Cockpit & God Mode active.');
+      showToast('👑 Welcome back, Luke! Founder Cockpit active.');
     });
   };
 
@@ -15772,14 +15757,7 @@ const LEADS_DATA = [
       if (mLevel) mLevel.textContent = `Level ${user.level} · ${getRankTitle(user.level)}`;
       if (mXp) mXp.textContent = `${user.xp} / 1,500 XP`;
 
-      // 5. Founder bypass card & Digest buttons
-      const fbContainer = document.getElementById('founderBypassContainer');
-      if (fbContainer) fbContainer.style.display = isFounder ? 'flex' : 'none';
-      const btnBypass = document.getElementById('btnToggleFounderBypass');
-      if (btnBypass) {
-        btnBypass.textContent = user.founderBypass ? 'Bypass: ON' : 'Bypass: OFF';
-        btnBypass.className = user.founderBypass ? 'btn btn-gold btn-sm' : 'btn btn-ghost btn-sm';
-      }
+      // 5. Founder digest buttons
       const btnModalDigest = document.getElementById('btnModalEmailDigest');
       const btnArenaDigest = document.getElementById('btnArenaDigest');
       if (btnModalDigest) btnModalDigest.style.display = isFounder ? 'inline-block' : 'none';
@@ -16696,22 +16674,6 @@ const LEADS_DATA = [
     });
   };
 
-  window.activateFounderBypass = function() {
-    const user = getActiveUser();
-    user.founderBypass = true;
-    saveUserProfiles();
-    updateUserUI();
-    showToast('👑 Founder Bypass Activated! Leads Dispatcher Unlocked.');
-  };
-
-  window.toggleFounderBypass = function() {
-    const user = getActiveUser();
-    user.founderBypass = !user.founderBypass;
-    saveUserProfiles();
-    updateUserUI();
-    showToast(`Founder Bypass: ${user.founderBypass ? 'ACTIVE (All Leads Unlocked)' : 'INACTIVE (Gated to Level 5)'}`);
-  };
-
   window.claimLicenseAndGoToLeads = function() {
     const modal = document.getElementById('licenseUnlockedModal');
     if (modal) modal.classList.remove('active');
@@ -16805,16 +16767,6 @@ const LEADS_DATA = [
     if (accountModal) accountModal.classList.remove('active');
     window.switchTab('tabAcademy');
   };
-
-  const btnToggleFounderBypass = document.getElementById('btnToggleFounderBypass');
-  if (btnToggleFounderBypass) {
-    btnToggleFounderBypass.addEventListener('click', window.toggleFounderBypass);
-  }
-
-  const btnFounderOverride = document.getElementById('btnFounderOverride');
-  if (btnFounderOverride) {
-    btnFounderOverride.addEventListener('click', window.activateFounderBypass);
-  }
 
   window.bootTeamRep = function(uid, skipConfirm = false) {
     const u = USER_PROFILES[uid];
