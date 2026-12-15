@@ -1,8 +1,9 @@
 /**
  * VantorX backend readiness probe.
  *
- * Vercel serves this function at /api/health because the Vercel project root
- * is the website/ directory. It deliberately reports only whether required
+ * Served at /api/health through a vercel.json rewrite into api/change-requests.js
+ * (kept out of api/ as its own function to stay within the Hobby plan's
+ * 12-function limit). It deliberately reports only whether required
  * environment variables exist; it never returns their values.
  */
 module.exports = async function handler(req, res) {

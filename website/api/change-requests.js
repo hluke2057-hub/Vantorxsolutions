@@ -1,7 +1,10 @@
 const { getSession, supabaseRequest, jsonError, methodNotAllowed } = require("./_lib/supabase");
 const { sendEmail } = require("./_lib/email");
+const healthHandler = require("./_lib/health");
 
 module.exports = async function handler(req, res) {
+  // /api/health is rewritten here (vercel.json) to stay within the Hobby plan's 12-function limit.
+  if (req.query && req.query.__route === "health") return healthHandler(req, res);
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "GET" && req.method !== "POST" && req.method !== "PATCH") {
     return methodNotAllowed(res, ["GET", "POST", "PATCH"]);
