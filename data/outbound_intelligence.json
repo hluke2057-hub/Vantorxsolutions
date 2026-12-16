@@ -1,6 +1,6 @@
 {
   "version": "5.1.0",
-  "lastUpdated": "2026-12-16T00:14:12.300Z",
+  "lastUpdated": "2026-12-16T20:58:41.574Z",
   "systemStatus": {
     "mode": "24/7 Multi-Service Autonomous Engine",
     "autoSenderStatus": "RUNNING",
@@ -30,7 +30,7 @@
     "zoomCtaTarget": "10-Minute Live Interactive Demo"
   },
   "metrics": {
-    "totalSent": 1292,
+    "totalSent": 1295,
     "totalOpened": 0,
     "totalUnopened48h": 0,
     "totalReplied": 0,
@@ -40,9 +40,9 @@
     "overallOpenRate": "0.0%",
     "overallReplyRate": "0.0%",
     "zoomBookingRate": "0.0%",
-    "todaySent": 11,
+    "todaySent": 3,
     "dailyLimit": 100,
-    "todayRemaining": 89
+    "todayRemaining": 97
   },
   "pitchVariants": [
     {
@@ -180,6 +180,59 @@
   ],
   "inboundResponses": [],
   "recentDispatches": [
+    {
+      "id": "az_249",
+      "company": "Turn It On Electric",
+      "owner": "Shane",
+      "title": "President",
+      "email": "service@turnitonelectric.com",
+      "phone": "(602) 884-8629",
+      "city": "Phoenix, AZ",
+      "trade": "Electrical",
+      "serviceCategory": "24/7 AI Phone Receptionist (Ava)",
+      "subject": "Final note regarding Turn It On Electric call capture",
+      "body": "Hi Shane,\n\nI haven't heard back, so I assume you're either completely satisfied with your current call capture setup or simply swamped right now.\n\nBefore I close out your audit file for Phoenix, AZ, I wanted to share your complete diagnostic numbers and live pricing architecture:\n-> https://www.vantorxsolutions.com/audit/?id=az_249\n\nIf you ever want to plug the $8,500/mo leak from missed calls or test our AI receptionist, you can always test Ava 24/7 at (561) 813-8602 or grab 15 minutes on my calendar.\n\nWishing you and the team at Turn It On Electric a great season.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "touch": 3,
+      "resendMessageId": "01a280a6-6eba-702a-ab11-7f89cf6136f0",
+      "sent": true,
+      "dispatchedAt": "2026-12-16T20:58:40.777Z"
+    },
+    {
+      "id": "fl_se_003",
+      "company": "Del-Air Heating & Air Conditioning",
+      "owner": "Rick Welter",
+      "title": "President & CEO",
+      "email": "service@delair.com",
+      "phone": "(844) 909-3003",
+      "city": "Boca Raton, FL",
+      "trade": "HVAC",
+      "serviceCategory": "Full Digital Infrastructure (Ava + Webflow + Speed-to-Lead)",
+      "subject": "Final note regarding Del-Air Heating & Air Conditioning call capture",
+      "body": "Hi Rick Welter,\n\nI haven't heard back, so I assume you're either completely satisfied with your current call capture setup or simply swamped right now.\n\nBefore I close out your audit file for Boca Raton, FL, I wanted to share your complete diagnostic numbers and live pricing architecture:\n-> https://www.vantorxsolutions.com/audit/?id=fl_se_003\n\nIf you ever want to plug the $14,200/mo leak from missed calls or test our AI receptionist, you can always test Ava 24/7 at (561) 813-8602 or grab 15 minutes on my calendar.\n\nWishing you and the team at Del-Air Heating & Air Conditioning a great season.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "estLoss": "$14,200/mo",
+      "touch": 3,
+      "resendMessageId": "01a280a6-7096-791f-b3be-107ff5f4fff3",
+      "sent": true,
+      "dispatchedAt": "2026-12-16T20:58:41.233Z"
+    },
+    {
+      "id": "fl_se_006",
+      "company": "Whale Roofing & Construction",
+      "owner": "Team",
+      "title": "Owner / Principal",
+      "email": "estimates@whaleroofing.com",
+      "phone": "(561) 778-7800",
+      "city": "Boca Raton, FL",
+      "trade": "Roofing",
+      "serviceCategory": "24/7 AI Phone Receptionist (Ava) and Storm Triage",
+      "subject": "Final note regarding Whale Roofing & Construction call capture",
+      "body": "Hi Team,\n\nI haven't heard back, so I assume you're either completely satisfied with your current call capture setup or simply swamped right now.\n\nBefore I close out your audit file for Boca Raton, FL, I wanted to share your complete diagnostic numbers and live pricing architecture:\n-> https://www.vantorxsolutions.com/audit/?id=fl_se_006\n\nIf you ever want to plug the $12,500/mo leak from missed calls or test our AI receptionist, you can always test Ava 24/7 at (561) 813-8602 or grab 15 minutes on my calendar.\n\nWishing you and the team at Whale Roofing & Construction a great season.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
+      "estLoss": "$12,500/mo",
+      "touch": 3,
+      "resendMessageId": "01a280a6-71e3-75bf-ba05-43e134966163",
+      "sent": true,
+      "dispatchedAt": "2026-12-16T20:58:41.564Z"
+    },
     {
       "id": "hou_196",
       "company": "DryMore Company",
@@ -1842,57 +1895,6 @@
       "resendMessageId": "01a23362-4326-7a80-a6be-96fe70a4d272",
       "sent": true,
       "dispatchedAt": "2026-12-01T20:53:27.487Z"
-    },
-    {
-      "id": "bw_035",
-      "company": "Complete Commercial Repair",
-      "owner": "Alan",
-      "title": "General Manager",
-      "email": "accounting@completecommercialrepair.com",
-      "phone": "(954) 782-7778",
-      "city": "Pompano Beach, FL",
-      "trade": "HVAC",
-      "serviceCategory": "AEO Engine (AI Search & Ranking)",
-      "subject": "Final note regarding Complete Commercial Repair call capture",
-      "body": "Hi Alan,\n\nI was running an AI search audit on ChatGPT, Perplexity, and Google Gemini for top-recommended HVAC contractors in Pompano Beach, FL.\n\nWhile Complete Commercial Repair has great local reviews, when homeowners ask ChatGPT or Perplexity 'Who is the best HVAC contractor near me?', the AI search engines aren't recommending you — they are directing high-ticket jobs to competitors.\n\nHere is why: Traditional SEO only targets old Google links. Today, millions of homeowners search using AI assistants on their phones. AI engines ignore traditional keywords unless your company has an engineered llms.txt protocol and structured Schema knowledge graph.\n\nI prepared your company's full AI search and operations audit here:\n-> https://www.vantorxsolutions.com/audit/?id=bw_035\n\nWe built the AEO Engine (Answer Engine Optimization) specifically for trade contractors to get you ranked as the #1 recommended answer across ChatGPT, Perplexity, Claude, and Gemini.\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you what ChatGPT says when local homeowners search for HVAC in Pompano Beach, FL?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 1,
-      "resendMessageId": "01a23362-439e-7c3e-981f-4e163ec52395",
-      "sent": true,
-      "dispatchedAt": "2026-12-01T20:53:27.611Z"
-    },
-    {
-      "id": "bw_039",
-      "company": "Thermal Concepts Inc.",
-      "owner": "Larry",
-      "title": "CEO",
-      "email": "info@thermalconcepts.com",
-      "phone": "(954) 472-4465",
-      "city": "Davie, FL",
-      "trade": "HVAC",
-      "serviceCategory": "Scale Enterprise Tier (,297/mo)",
-      "subject": "Final note regarding Thermal Concepts Inc. call capture",
-      "body": "Hi Larry,\n\nI was running an AI search audit on ChatGPT, Perplexity, and Google Gemini for top-recommended HVAC contractors in Davie, FL.\n\nWhile Thermal Concepts Inc. has great local reviews, when homeowners ask ChatGPT or Perplexity 'Who is the best HVAC contractor near me?', the AI search engines aren't recommending you — they are directing high-ticket jobs to competitors.\n\nHere is why: Traditional SEO only targets old Google links. Today, millions of homeowners search using AI assistants on their phones. AI engines ignore traditional keywords unless your company has an engineered llms.txt protocol and structured Schema knowledge graph.\n\nI prepared your company's full AI search and operations audit here:\n-> https://www.vantorxsolutions.com/audit/?id=bw_039\n\nWe built the AEO Engine (Answer Engine Optimization) specifically for trade contractors to get you ranked as the #1 recommended answer across ChatGPT, Perplexity, Claude, and Gemini.\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you what ChatGPT says when local homeowners search for HVAC in Davie, FL?\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 1,
-      "resendMessageId": "01a23362-441c-7a9a-9ec9-11e64b93328a",
-      "sent": true,
-      "dispatchedAt": "2026-12-01T20:53:27.731Z"
-    },
-    {
-      "id": "md_064",
-      "company": "Dade Super Cool",
-      "owner": "Omar",
-      "title": "Owner",
-      "email": "sales@dadesupercoolac.com",
-      "phone": "(305) 556-2665",
-      "city": "Hialeah, FL",
-      "trade": "HVAC",
-      "serviceCategory": "24/7 AI Phone Receptionist (Ava)",
-      "subject": "Final note regarding Dade Super Cool call capture",
-      "body": "Hi Omar,\n\nSaw your solid reputation in Hialeah, FL — congrats on building a trusted local brand.\n\nI was auditing local HVAC providers in Hialeah, FL and noticed that after 5:00 PM and on weekends, customer calls either hit an answering service or go straight to voicemail.\n\nIn HVAC, customers needing prompt service almost never wait for a callback — they hang up and call the next competitor who answers. We calculated that missing just 2–3 after-hours or overflow calls a week costs Dade Super Cool roughly $8,500/mo in lost jobs.\n\nI put together your confidential live diagnostic file here:\n-> https://www.vantorxsolutions.com/audit/?id=md_064\n\nWe built Ava, an AI phone receptionist designed specifically for service businesses:\n1. Answers in 1 ring, 24/7/365, with natural human conversation\n2. Triages urgent requests vs. general inquiries\n3. Books appointments directly into your Google / Outlook calendar\n4. Sends priority SMS alerts directly to your on-call team or cell phone\n\nCould we jump on a brief 10–15 minute Zoom screen share this week so I can show you how Ava handles a live call test?\n\nYou can also test Ava live right now from your cell phone at (561) 813-8602.\n\nBest,\nLuke\nFounder, VantorX Solutions\nDirect: (561) 813-8602\nWebsite: https://www.vantorxsolutions.com",
-      "touch": 1,
-      "resendMessageId": "01a23362-44f4-736a-9347-574f32cdca23",
-      "sent": true,
-      "dispatchedAt": "2026-12-01T20:53:27.948Z"
     }
   ],
   "objectionCatalog": {
@@ -1960,6 +1962,6 @@
     "totalReps": 4,
     "certifiedLevel5": 4,
     "totalBossesDefeated": 32,
-    "lastRosterUpdate": "2026-12-16T00:14:12.303Z"
+    "lastRosterUpdate": "2026-12-16T20:58:41.579Z"
   }
 }
